@@ -1,0 +1,10 @@
+Code Smells:
+
+- nomed ruins
+- comentários
+- código morto
+- linha em branco
+- excesso de condições
+- tratamento inadequado de erros
+- variáveis declaradas em conjunto
+- números mágicos
